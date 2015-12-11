@@ -18,8 +18,7 @@ BareDroid allows for bare-metal malware analysis on off-the-shelf Android device
 ##Publication
 Simone Mutti, Yanick Fratantonio, Antonio Bianchi, Luca Invernizzi, Jacopo Corbetta, Christopher Kruegel, and Giovanni Vigna. "[BareDroid: Large-Scale Analysis of Android Apps on Real Devices](https://www.acsac.org/2015/openconf/modules/request.php?module=oc_program&action=view.php&id=135&type=3&a=)" Proceedings of the 31st Annual Computer Security Applications Conference. Los Angeles, CA, December 2015.
 
-
-
-
-
 ##Acknowledgement
+We would like to thank the anonymous reviewers and our shepherd, William Enck, for their valuable feedback.
+This material is based on research sponsored by DARPA under agreements number FA8750-12-2-0101 and FA8750-
+15-2-0084. The U.S. Government is authorized to reproduce and distribute reprints for Governmental purposes notwithstanding any copyright notation thereon. The work was also supported by the Office of Naval Research (ONR) under grant N000140911042, the Army Research Office (ARO) under grant W911NF0910553, by the National Science Foundation under grant CNS-1408632, by Lastline, Inc., and Secure Business Austria. This work was also partially supported by a Google Research Award (winter 2014) and by the Italian Ministry of Research within the PRIN project “GenData2020.”
