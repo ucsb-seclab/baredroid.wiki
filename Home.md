@@ -1,10 +1,4 @@
-                ____                 _____            _     _ 
-               |  _ \               |  __ \          (_)   | |
-               | |_) | __ _ _ __ ___| |  | |_ __ ___  _  __| |
-Welcome to the |  _ < / _` | '__/ _ \ |  | | '__/ _ \| |/ _` | wiki!
-               | |_) | (_| | | |  __/ |__| | | | (_) | | (_| |
-               |____/ \__,_|_|  \___|_____/|_|  \___/|_|\__,_|
- 
+#Welcome to the BareDroid wiki!
 
 BareDroid is a scalable bare-metal malware-analysis platform for Android devices, _the first infrastructure of this kind_.
 
